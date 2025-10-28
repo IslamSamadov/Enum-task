@@ -1,0 +1,15 @@
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\bin\Debug\net6.0\Enum-Task.exe
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\bin\Debug\net6.0\Enum-Task.deps.json
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\bin\Debug\net6.0\Enum-Task.runtimeconfig.json
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\bin\Debug\net6.0\Enum-Task.dll
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\bin\Debug\net6.0\Enum-Task.pdb
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.csproj.AssemblyReference.cache
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.AssemblyInfoInputs.cache
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.AssemblyInfo.cs
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.csproj.CoreCompileInputs.cache
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.dll
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\refint\Enum-Task.dll
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.pdb
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\Enum-Task.genruntimeconfig.cache
+C:\Users\II novbe\Desktop\Enum-Task\Enum-Task\obj\Debug\net6.0\ref\Enum-Task.dll
